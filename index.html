@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Capitalism Lab — Snark Edition</title>
+    <style>
+      html, body {
+        height: 100%;
+        margin: 0;
+        background: #0e0f12;
+        color: #e6e6e6;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      }
+      #root {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: stretch;
+        justify-content: stretch;
+        overflow: hidden;
+      }
+      canvas {
+        width: 100vw;
+        height: 100vh;
+        display: block;
+        background: #0b0c0f;
+        image-rendering: crisp-edges;
+        image-rendering: -webkit-optimize-contrast;
+      }
+      noscript {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <canvas id="game"></canvas>
+      <noscript>
+        <div>
+          <h1>Capitalism Lab — Snark Edition</h1>
+          <p>This game needs JavaScript. Capitalism also needs liquidity. You currently have neither.</p>
+        </div>
+      </noscript>
+    </div>
+    <script src="/workspace/game.js"></script>
+  </body>
+</html>
